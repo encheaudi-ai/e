@@ -115,7 +115,7 @@ getgenv().ExunysDeveloperAimbot = {
 
 	FOVSettings = {
 		Enabled = true,
-		Visible = true,
+		Visible = false, -- <<-- changed to false so the FOV Circle is not visible
 
 		Radius = 90,
 		NumSides = 60,
